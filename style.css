@@ -1,0 +1,65 @@
+body {
+  background-color: rgb(177, 177, 44);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 120px;
+}
+
+.container {
+  width: 300px;
+  height: 450px;
+  border: 1px solid black;
+  border-radius: 12px;
+  background-color: white;
+  padding: 20px;
+  box-shadow: 10px 10px 20px 1px black;
+}
+
+#main-photo {
+  width: 90%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 10px auto 0 auto;
+}
+
+.learn {
+  background-color: rgb(177, 177, 44);
+  width: 100px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 800;
+  font-size: 18px;
+  border-radius: 5px;
+}
+
+.head {
+  font-weight: 1000;
+  font-size: 20px;
+}
+
+.footer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+#author-photo {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+.author-name {
+  font-weight: 800;
+  font-size: 14px;
+}
